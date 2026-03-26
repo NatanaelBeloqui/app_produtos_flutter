@@ -1,6 +1,6 @@
 # 📦 App de Cadastro de Produtos
 
-**Nome:** [Miguel Antônio]
+**Nome:** [Natanael Barros]
 **Turma:** ADS 5ª Fase — 2026/1
 **Disciplina:** Desenvolvimento para Dispositivos Móveis
 
